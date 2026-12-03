@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T19:36:30Z",
+  "title": "Design System: DeepSeek Harness Plugins",
+  "extensions": {
+    "colorMeta": {
+      "vermilion": {
+        "role": "primary",
+        "displayName": "Signal Vermilion",
+        "canonical": "#b92b14",
+        "tonalRamp": [
+          "oklch(22% 0.09 29)",
+          "oklch(32% 0.13 29)",
+          "oklch(42% 0.16 29)",
+          "oklch(50% 0.18 29)",
+          "oklch(60% 0.17 29)",
+          "oklch(72% 0.12 29)",
+          "oklch(84% 0.07 29)",
+          "oklch(94% 0.025 29)"
+        ]
+      },
+      "vermilion-hover": {
+        "role": "primary",
+        "displayName": "Deep Vermilion",
+        "canonical": "#96210e",
+        "tonalRamp": [
+          "oklch(19% 0.08 29)",
+          "oklch(28% 0.12 29)",
+          "oklch(37% 0.14 29)",
+          "oklch(44% 0.15 29)",
+          "oklch(55% 0.14 29)",
+          "oklch(68% 0.10 29)",
+          "oklch(82% 0.06 29)",
+          "oklch(93% 0.02 29)"
+        ]
+      },
+      "navy": {
+        "role": "primary",
+        "displayName": "Deep Technical Navy",
+        "canonical": "#0b1936",
+        "tonalRamp": [
+          "oklch(16% 0.05 262)",
+          "oklch(22% 0.06 262)",
+          "oklch(30% 0.07 262)",
+          "oklch(42% 0.07 262)",
+          "oklch(55% 0.06 262)",
+          "oklch(70% 0.04 262)",
+          "oklch(84% 0.025 262)",
+          "oklch(95% 0.01 262)"
+        ]
+      },
+      "navy-mid": {
+        "role": "primary",
+        "displayName": "Mid Technical Navy",
+        "canonical": "#132347",
+        "tonalRamp": [
+          "oklch(18% 0.055 262)",
+          "oklch(26% 0.07 262)",
+          "oklch(34% 0.075 262)",
+          "oklch(46% 0.07 262)",
+          "oklch(58% 0.06 262)",
+          "oklch(72% 0.04 262)",
+          "oklch(85% 0.02 262)",
+          "oklch(95% 0.01 262)"
+        ]
+      },
+      "claude-amber": {
+        "role": "secondary",
+        "displayName": "Claude Signal Amber",
+        "canonical": "#d97706",
+        "tonalRamp": [
+          "oklch(24% 0.06 64)",
+          "oklch(36% 0.09 64)",
+          "oklch(48% 0.12 64)",
+          "oklch(60% 0.15 64)",
+          "oklch(68% 0.16 64)",
+          "oklch(78% 0.13 64)",
+          "oklch(88% 0.08 64)",
+          "oklch(96% 0.03 64)"
+        ]
+      },
+      "agy-blue": {
+        "role": "secondary",
+        "displayName": "Antigravity Signal Blue",
+        "canonical": "#3b82f6",
+        "tonalRamp": [
+          "oklch(22% 0.08 259)",
+          "oklch(34% 0.12 259)",
+          "oklch(46% 0.16 259)",
+          "oklch(62% 0.18 259)",
+          "oklch(70% 0.15 259)",
+          "oklch(80% 0.10 259)",
+          "oklch(89% 0.05 259)",
+          "oklch(96% 0.02 259)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Warm Matte Paperboard",
+        "canonical": "#f0eee9",
+        "tonalRamp": [
+          "oklch(20% 0.01 85)",
+          "oklch(34% 0.01 85)",
+          "oklch(48% 0.01 85)",
+          "oklch(62% 0.01 85)",
+          "oklch(76% 0.01 85)",
+          "oklch(86% 0.008 85)",
+          "oklch(95% 0.008 85)",
+          "oklch(98% 0.004 85)"
+        ]
+      },
+      "paper-bright": {
+        "role": "neutral",
+        "displayName": "Bright Stock Paper",
+        "canonical": "#f8f7f4",
+        "tonalRamp": [
+          "oklch(20% 0.008 85)",
+          "oklch(34% 0.008 85)",
+          "oklch(48% 0.008 85)",
+          "oklch(64% 0.008 85)",
+          "oklch(78% 0.007 85)",
+          "oklch(88% 0.006 85)",
+          "oklch(97.5% 0.005 85)",
+          "oklch(99% 0.002 85)"
+        ]
+      },
+      "pure-white": {
+        "role": "neutral",
+        "displayName": "Pure White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(28% 0 0)",
+          "oklch(42% 0 0)",
+          "oklch(56% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(82% 0 0)",
+          "oklch(92% 0 0)",
+          "oklch(100% 0 0)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Charcoal Ink",
+        "canonical": "#111827",
+        "tonalRamp": [
+          "oklch(15% 0.02 260)",
+          "oklch(21% 0.025 260)",
+          "oklch(32% 0.025 260)",
+          "oklch(45% 0.02 260)",
+          "oklch(58% 0.02 260)",
+          "oklch(72% 0.015 260)",
+          "oklch(86% 0.01 260)",
+          "oklch(96% 0.005 260)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "canonical": "#465066",
+        "tonalRamp": [
+          "oklch(18% 0.025 262)",
+          "oklch(30% 0.03 262)",
+          "oklch(43% 0.035 262)",
+          "oklch(54% 0.035 262)",
+          "oklch(66% 0.03 262)",
+          "oklch(78% 0.02 262)",
+          "oklch(88% 0.012 262)",
+          "oklch(96% 0.006 262)"
+        ]
+      },
+      "ink-on-navy": {
+        "role": "neutral",
+        "displayName": "Chalk Paper Ink",
+        "canonical": "#f3f1ec",
+        "tonalRamp": [
+          "oklch(20% 0.008 85)",
+          "oklch(34% 0.008 85)",
+          "oklch(48% 0.008 85)",
+          "oklch(62% 0.008 85)",
+          "oklch(76% 0.007 85)",
+          "oklch(86% 0.007 85)",
+          "oklch(96% 0.007 85)",
+          "oklch(99% 0.003 85)"
+        ]
+      },
+      "ink-on-navy-muted": {
+        "role": "neutral",
+        "displayName": "Cool Mist Ink",
+        "canonical": "#c2cde0",
+        "tonalRamp": [
+          "oklch(20% 0.02 260)",
+          "oklch(32% 0.025 260)",
+          "oklch(46% 0.03 260)",
+          "oklch(60% 0.03 260)",
+          "oklch(74% 0.03 260)",
+          "oklch(84% 0.028 260)",
+          "oklch(92% 0.015 260)",
+          "oklch(97% 0.006 260)"
+        ]
+      },
+      "toggle-track": {
+        "role": "neutral",
+        "displayName": "Slate Toggle Track",
+        "canonical": "#53617a",
+        "tonalRamp": [
+          "oklch(18% 0.03 262)",
+          "oklch(30% 0.035 262)",
+          "oklch(42% 0.04 262)",
+          "oklch(49% 0.04 262)",
+          "oklch(62% 0.035 262)",
+          "oklch(75% 0.025 262)",
+          "oklch(87% 0.015 262)",
+          "oklch(95% 0.007 262)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline Rule",
+        "canonical": "rgba(19, 35, 71, 0.2)",
+        "tonalRamp": [
+          "rgba(19, 35, 71, 0.9)",
+          "rgba(19, 35, 71, 0.72)",
+          "rgba(19, 35, 71, 0.54)",
+          "rgba(19, 35, 71, 0.42)",
+          "rgba(19, 35, 71, 0.30)",
+          "rgba(19, 35, 71, 0.20)",
+          "rgba(19, 35, 71, 0.12)",
+          "rgba(19, 35, 71, 0.06)"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Heavy Hairline Rule",
+        "canonical": "rgba(19, 35, 71, 0.42)",
+        "tonalRamp": [
+          "rgba(19, 35, 71, 0.92)",
+          "rgba(19, 35, 71, 0.76)",
+          "rgba(19, 35, 71, 0.60)",
+          "rgba(19, 35, 71, 0.42)",
+          "rgba(19, 35, 71, 0.30)",
+          "rgba(19, 35, 71, 0.20)",
+          "rgba(19, 35, 71, 0.12)",
+          "rgba(19, 35, 71, 0.06)"
+        ]
+      },
+      "rule-on-navy": {
+        "role": "neutral",
+        "displayName": "Inverted Hairline Rule",
+        "canonical": "rgba(243, 241, 236, 0.16)",
+        "tonalRamp": [
+          "rgba(243, 241, 236, 0.06)",
+          "rgba(243, 241, 236, 0.12)",
+          "rgba(243, 241, 236, 0.16)",
+          "rgba(243, 241, 236, 0.28)",
+          "rgba(243, 241, 236, 0.42)",
+          "rgba(243, 241, 236, 0.60)",
+          "rgba(243, 241, 236, 0.80)",
+          "rgba(243, 241, 236, 0.95)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Monumental uppercase hero headline on the deep navy box-front band."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Uppercase section headings inside 2px/1px navy rule bands and plugin titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Agent comparison column titles and mid-hierarchy subheadings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Primary editorial prose, feature descriptions, and specification copy."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase tabular monospace table headers, mobile data-labels, plate titles, buttons, tabs, and badges."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Shell install commands in the tear-out bar and multi-line code sheets."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Primary mechanical easing for nav links (160ms), profile toggle (180ms), copy buttons (160ms/120ms), and plate zoom hover (180ms)."
+      },
+      {
+        "name": "ease-control",
+        "value": "150ms ease",
+        "purpose": "Snappy color and border transitions for install tabs and mini-copy buttons."
+      },
+      {
+        "name": "draw-trace",
+        "value": "780ms cubic-bezier(0.16, 1, 0.3, 1) 120ms both",
+        "purpose": "Authored SVG stroke-dashoffset reveal on the vermilion connector shaft between Plate 01 and Plate 02."
+      },
+      {
+        "name": "fade-head",
+        "value": "420ms cubic-bezier(0.16, 1, 0.3, 1) 520ms both",
+        "purpose": "Follow-through arrowhead opacity and 4px slide-in after the vermilion connector shaft draws."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "md",
+        "value": "1040px"
+      },
+      {
+        "name": "sm",
+        "value": "720px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Copy Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-contrast Signal Vermilion action button for copying the hero install command.",
+      "html": "<button type=\"button\" class=\"ds-copy-btn\">COPY</button>",
+      "css": ".ds-copy-btn { appearance: none; border: 0; background-color: var(--vermilion, #b92b14); color: #ffffff; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.07em; padding: 0.68rem 1.35rem; border-radius: 4px; cursor: pointer; min-width: 96px; transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1), transform 120ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-copy-btn:hover { background-color: var(--vermilion-hover, #96210e); } .ds-copy-btn:active { transform: translateY(1px); } .ds-copy-btn:focus-visible { outline: 2px solid var(--vermilion, #b92b14); outline-offset: 2px; }"
+    },
+    {
+      "name": "Mini Copy Button",
+      "kind": "button",
+      "refersTo": "button-mini-copy",
+      "description": "Compact hairline-bordered copy button housed inside code sheet headers.",
+      "html": "<button type=\"button\" class=\"ds-mini-copy\">COPY</button>",
+      "css": ".ds-mini-copy { appearance: none; border: 1px solid var(--rule-strong, rgba(19, 35, 71, 0.42)); background: #ffffff; color: var(--navy, #0b1936); font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em; padding: 0.25rem 0.6rem; border-radius: 3px; cursor: pointer; transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease; } .ds-mini-copy:hover { border-color: var(--vermilion, #b92b14); color: var(--vermilion, #b92b14); } .ds-mini-copy:focus-visible { outline: 2px solid var(--vermilion, #b92b14); outline-offset: 2px; }"
+    },
+    {
+      "name": "Profile Toggle Pill",
+      "kind": "custom",
+      "refersTo": "toggle-pill-active",
+      "description": "Binary DESKTOP | WEB profile selector — the sole pill-shaped control in the system.",
+      "html": "<div class=\"ds-profile-toggle\" role=\"group\" aria-label=\"Profile\"><button type=\"button\" class=\"ds-toggle-btn ds-is-active\" aria-pressed=\"true\">DESKTOP</button><button type=\"button\" class=\"ds-toggle-btn\" aria-pressed=\"false\">WEB</button></div>",
+      "css": ".ds-profile-toggle { display: inline-flex; padding: 3px; background-color: #53617a; border-radius: 999px; } .ds-toggle-btn { appearance: none; border: 0; background: transparent; color: rgba(248, 247, 244, 0.85); font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em; padding: 0.42rem 0.85rem; border-radius: 999px; cursor: pointer; transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), color 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-toggle-btn.ds-is-active { background-color: var(--navy, #0b1936); color: #ffffff; } .ds-toggle-btn:focus-visible { outline: 2px solid var(--vermilion, #b92b14); outline-offset: 2px; }"
+    },
+    {
+      "name": "Install Method Tab",
+      "kind": "nav",
+      "refersTo": "tab-install",
+      "description": "Compact monospace tab button switching between npm, Release Zip, and From Source panels.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button type=\"button\" class=\"ds-tab-btn ds-is-active\" role=\"tab\" aria-selected=\"true\">npm (DSH CLI)</button><button type=\"button\" class=\"ds-tab-btn\" role=\"tab\" aria-selected=\"false\">Release Zip</button></div>",
+      "css": ".ds-tabs { display: inline-flex; gap: 0.35rem; } .ds-tab-btn { appearance: none; border: 1px solid var(--rule, rgba(19, 35, 71, 0.2)); background: transparent; color: var(--ink-muted, #465066); font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.78rem; font-weight: 600; padding: 0.38rem 0.78rem; border-radius: 3px; cursor: pointer; transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease; } .ds-tab-btn:hover { border-color: var(--navy, #0b1936); color: var(--navy, #0b1936); } .ds-tab-btn.ds-is-active { background-color: var(--navy, #0b1936); border-color: var(--navy, #0b1936); color: var(--paper-bright, #f8f7f4); } .ds-tab-btn:focus-visible { outline: 2px solid var(--vermilion, #b92b14); outline-offset: 2px; }"
+    },
+    {
+      "name": "Perforated Tear-Out Install Bar",
+      "kind": "custom",
+      "refersTo": "install-bar",
+      "description": "Signature flat seam-straddling command coupon with 1.5px dashed perimeter, four 8px corner registration ticks, command readout, and vermilion copy action.",
+      "html": "<div class=\"ds-install-bar\"><span class=\"ds-tick ds-tl\"></span><span class=\"ds-tick ds-tr\"></span><span class=\"ds-tick ds-bl\"></span><span class=\"ds-tick ds-br\"></span><div class=\"ds-readout\"><code>dsh plugin --profile desktop add @nikodem5/dsh-web-terminal</code></div><button type=\"button\" class=\"ds-bar-copy\">COPY</button></div>",
+      "css": ".ds-install-bar { position: relative; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0.9rem; padding: 0.72rem 0.9rem; background-color: var(--paper-bright, #f8f7f4); border: 1.5px dashed rgba(19, 35, 71, 0.48); border-radius: 6px; } .ds-tick { position: absolute; width: 8px; height: 8px; border-color: var(--navy-mid, #132347); border-style: solid; pointer-events: none; } .ds-tl { top: 4px; left: 4px; border-width: 1.5px 0 0 1.5px; } .ds-tr { top: 4px; right: 4px; border-width: 1.5px 1.5px 0 0; } .ds-bl { bottom: 4px; left: 4px; border-width: 0 0 1.5px 1.5px; } .ds-br { bottom: 4px; right: 4px; border-width: 0 1.5px 1.5px 0; } .ds-readout { min-width: 0; padding: 0.56rem 0.85rem; background: #ffffff; border: 1px solid var(--rule, rgba(19, 35, 71, 0.2)); border-radius: 4px; overflow-x: auto; } .ds-readout code { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.88rem; color: var(--navy, #0b1936); white-space: nowrap; } .ds-bar-copy { border: 0; background: var(--vermilion, #b92b14); color: #ffffff; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.07em; padding: 0.68rem 1.25rem; border-radius: 4px; cursor: pointer; } .ds-bar-copy:hover { background: var(--vermilion-hover, #96210e); }"
+    },
+    {
+      "name": "Code Sheet",
+      "kind": "card",
+      "refersTo": "code-sheet",
+      "description": "Flat Bright Stock Paper container for multi-line shell commands with a hairline header bar.",
+      "html": "<div class=\"ds-code-sheet\"><div class=\"ds-sheet-head\"><span>Desktop app (--profile desktop)</span><button type=\"button\" class=\"ds-sheet-copy\">COPY</button></div><pre><code>dsh plugin --profile desktop add @nikodem5/dsh-web-terminal</code></pre></div>",
+      "css": ".ds-code-sheet { background-color: var(--paper-bright, #f8f7f4); border: 1px solid var(--rule-strong, rgba(19, 35, 71, 0.42)); border-radius: 4px; overflow: hidden; } .ds-sheet-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.55rem 0.85rem; border-bottom: 1px solid var(--rule, rgba(19, 35, 71, 0.2)); font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.78rem; color: var(--ink-muted, #465066); } .ds-code-sheet pre { margin: 0; padding: 0.95rem; overflow-x: auto; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.85rem; line-height: 1.65; color: var(--navy, #0b1936); } .ds-sheet-copy { border: 1px solid var(--rule-strong, rgba(19, 35, 71, 0.42)); background: #ffffff; color: var(--navy, #0b1936); font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em; padding: 0.25rem 0.6rem; border-radius: 3px; cursor: pointer; } .ds-sheet-copy:hover { border-color: var(--vermilion, #b92b14); color: var(--vermilion, #b92b14); }"
+    },
+    {
+      "name": "Reference Plate Frame",
+      "kind": "card",
+      "refersTo": "plate-frame",
+      "description": "Numbered Bright Stock Paper frame housing a real 16:10 product screenshot with click-to-zoom hover accent.",
+      "html": "<figure class=\"ds-plate\"><figcaption class=\"ds-plate-head\"><span class=\"ds-plate-title\">PLATE 01 — TERMINALS</span><span class=\"ds-plate-meta\">dsh-web-terminal</span></figcaption><div class=\"ds-plate-shot\">16:10 Product Plate</div></figure>",
+      "css": ".ds-plate { margin: 0; background-color: var(--paper-bright, #f8f7f4); border: 1px solid var(--rule-strong, rgba(19, 35, 71, 0.42)); border-radius: 4px; padding: 0.65rem 0.7rem 0.7rem; } .ds-plate-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.75rem; padding-bottom: 0.5rem; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-variant-numeric: tabular-nums; } .ds-plate-title { font-weight: 700; font-size: 0.82rem; letter-spacing: 0.04em; color: var(--navy, #0b1936); } .ds-plate-meta { font-size: 0.73rem; color: var(--ink-muted, #465066); } .ds-plate-shot { display: grid; place-items: center; aspect-ratio: 16 / 10; border: 1px solid rgba(19, 35, 71, 0.25); border-radius: 3px; background: #13151a; color: #c2cde0; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.78rem; transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-plate-shot:hover { border-color: var(--vermilion, #b92b14); }"
+    },
+    {
+      "name": "Topbar Navigation",
+      "kind": "nav",
+      "description": "Deep navy box-front navigation bar with condensed brand mark, tabular version, and vermilion-underlined links.",
+      "html": "<header class=\"ds-topbar\"><a class=\"ds-brand\" href=\"#\"><span class=\"ds-brand-name\">DSH PLUGINS</span><span class=\"ds-brand-ver\">v0.2.1</span></a><nav class=\"ds-nav\"><a href=\"#agents\">Agents</a><a href=\"#plugins\">Plugins</a><a href=\"#security\">Security</a><a href=\"#install\">Install</a></nav></header>",
+      "css": ".ds-topbar { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 0.95rem 1.25rem; background-color: var(--navy, #0b1936); border-bottom: 1px solid var(--rule-on-navy, rgba(243, 241, 236, 0.16)); } .ds-brand { display: inline-flex; align-items: baseline; gap: 0.6rem; text-decoration: none; color: var(--ink-on-navy, #f3f1ec); } .ds-brand-name { font-family: var(--font-display, 'Smooch Sans', 'Arial Narrow', sans-serif); font-weight: 700; font-size: 1.55rem; letter-spacing: 0.04em; line-height: 1; } .ds-brand-ver { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.82rem; color: var(--ink-on-navy-muted, #c2cde0); font-variant-numeric: tabular-nums; } .ds-nav { display: flex; align-items: center; gap: 1.35rem; } .ds-nav a { color: var(--ink-on-navy, #f3f1ec); text-decoration: none; font-family: var(--font-body, 'Public Sans', sans-serif); font-size: 0.92rem; font-weight: 500; text-underline-offset: 4px; transition: color 160ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-nav a:hover { color: #ffffff; text-decoration: underline; text-decoration-color: var(--vermilion, #b92b14); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Systems Reference Foldout",
+    "overview": "This visual system treats developer documentation and tooling presentation as a two-ink printed systems-software box front and technical reference sheet. Rather than adopting the dark-mode, glowing-card SaaS template, it anchors the upper structural band in deep technical navy and opens onto warm uncoated matte paperboard below. Information is organized with editorial clarity: bold condensed display headings, tabular monospace specifications, crisp slate hairlines, and real product screenshots framed as numbered reference plates.\n\nDensity is disciplined and airy. Paperboard breathing room separates structural sections headed by heavy 2px navy rules, while interactive controls stay crisp, mechanical, and tactile—centered around a flat perforated tear-out command bar straddling the seam between navy and paperboard. Color is spent with print-shop restraint: signal vermilion is reserved for primary actions, active routing traces, and focus rings; agent identity dots appear only where Claude Code and Antigravity CLI are explicitly distinguished.",
+    "keyCharacteristics": [
+      "Two-ink print polarity: full-bleed Deep Technical Navy header band above warm Matte Paperboard body",
+      "Condensed geometric display headlines paired with neutral humanist body copy and tabular JetBrains Mono specs",
+      "Strictly flat, hairline-ruled information architecture—zero drop shadows anywhere on the sheet",
+      "Real product workspaces framed as numbered reference plates linked by an animated vermilion routing trace",
+      "Zero-dependency static craft: self-hosted WOFF2 fonts, native <dialog> lightbox, and crisp mechanical transitions with full reduced-motion support"
+    ],
+    "rules": [
+      {
+        "name": "The Two-Ink Signal Rule",
+        "body": "Signal Vermilion is spent only on primary actions, routing traces, links, and focus states—never as a background wash or decorative container fill. Its scarcity makes the COPY action and CHANGED BY AGENT trace immediately legible.",
+        "section": "colors"
+      },
+      {
+        "name": "The Scoped Agent Dot Rule",
+        "body": "Claude Signal Amber and Antigravity Signal Blue appear strictly as 8px indicator dots next to their respective CLI names; they never bleed into buttons, borders, or section headings.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Spec Rule",
+        "body": "Version tags, plate headers, and specification tables always enable font-variant-numeric: tabular-nums so columns, version numbers, and numbered plates align with mechanical precision.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ruled-Band Cadence Rule",
+        "body": "Every major content section begins with a 2px navy top rule and a 1px hairline bottom rule rather than a boxed card wrapper, preserving open paperboard breathing room across the page.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "All surfaces—including the seam-straddling tear-out install bar, reference plates, code sheets, tables, and specification lists—carry zero box-shadow. Separation is always drawn with ink, rules, perforation, or tonal stock.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the two-ink polarity intact: Deep Technical Navy (#0b1936) owns the top header band and structural rules, while Warm Matte Paperboard (#f0eee9) owns the document ground.",
+      "Do use font-variant-numeric: tabular-nums on version strings, plate titles, and specification tables.",
+      "Do reserve Signal Vermilion (#b92b14) for primary actions, active routing traces, links, and :focus-visible outlines (2px solid).",
+      "Do frame real product screenshots as numbered plates in paper-bright frames with 1px rule-strong borders and click-to-zoom lightbox support.",
+      "Do honor prefers-reduced-motion: reduce on all animations, interactive transitions, and smooth scrolling."
+    ],
+    "donts": [
+      "Don't add drop shadows to any surface—including the seam-straddling install bar, reference plates, code sheets, tables, or feature columns.",
+      "Don't wrap specification sections in boxed cards when a 2px navy top rule and open paperboard spacing establish the boundary.",
+      "Don't use pill radii (999px) on buttons or tabs; pill geometry belongs exclusively to the DESKTOP | WEB binary profile toggle.",
+      "Don't use Claude Signal Amber (#d97706) or Antigravity Signal Blue (#3b82f6) outside their 8px agent indicator dots.",
+      "Don't introduce decorative gradients, dark-mode glows, or synthetic testimonials/metrics onto the reference sheet."
+    ]
+  }
+}

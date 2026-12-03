@@ -1,0 +1,10 @@
+.agents/
+.codex/
+.gemini/
+.impeccable/config.local.json
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/build/
+.DS_Store
+Thumbs.db

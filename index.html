@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DeepSeek Harness Plugins — dsh-web-terminal &amp; dsh-code-editor</title>
+  <meta name="description" content="Local-first DeepSeek Harness plugins for running Claude Code and Antigravity CLI agents side by side in persistent PTY terminals and reviewing every git diff in Monaco.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="band-navy" id="top">
+    <div class="shell">
+      <div class="topbar">
+        <a class="brand-mark" href="#top">
+          <span class="brand-name">DSH PLUGINS</span>
+          <span class="brand-version">v0.2.1</span>
+        </a>
+        <nav class="top-nav" aria-label="Primary">
+          <a href="#agents">Agents</a>
+          <a href="#plugins">Plugins</a>
+          <a href="#security">Security</a>
+          <a href="#install">Install</a>
+          <a class="nav-external" href="https://github.com/Nikodem5/dsh-web-terminal" target="_blank" rel="noopener noreferrer">
+            GitHub
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3.5 2.5H9.5V8.5M9.2 2.8L2.5 9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+            </svg>
+          </a>
+        </nav>
+      </div>
+
+      <div class="hero-copy">
+        <h1 class="hero-headline">TWO LOCAL PLUGINS. ONE AGENT LOOP.</h1>
+        <p class="hero-subcopy">
+          Run <strong>Claude Code</strong> and <strong>Antigravity CLI</strong> side by side in persistent local PTY terminals and inspect every git diff in a full Monaco editor. Zero cloud proxy, pure loopback.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="install-seam" aria-label="Quick install">
+      <div class="shell">
+        <div class="install-bar" role="region" aria-label="Install command">
+          <span class="tick tick-tl" aria-hidden="true"></span>
+          <span class="tick tick-tr" aria-hidden="true"></span>
+          <span class="tick tick-bl" aria-hidden="true"></span>
+          <span class="tick tick-br" aria-hidden="true"></span>
+
+          <div class="profile-toggle" role="group" aria-label="DeepSeek Harness profile">
+            <button type="button" class="toggle-btn is-active" data-profile="desktop" aria-pressed="true">DESKTOP</button>
+            <button type="button" class="toggle-btn" data-profile="web" aria-pressed="false">WEB</button>
+          </div>
+
+          <div class="command-readout">
+            <code id="hero-cmd">dsh plugin --profile desktop add @nikodem5/dsh-web-terminal</code>
+          </div>
+
+          <button type="button" class="copy-btn" id="hero-copy" data-copy-target="hero-cmd">
+            <span class="copy-label">COPY</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="plates-section" aria-label="Workspace overview">
+      <div class="shell">
+        <div class="plates-spread">
+          <figure class="plate-frame">
+            <figcaption class="plate-header">
+              <span class="plate-title">PLATE 01 — TERMINALS</span>
+              <span class="plate-meta">dsh-web-terminal · CLAUDE &amp; ANTIGRAVITY PTY WORKSPACE</span>
+            </figcaption>
+            <button type="button" class="plate-zoom" data-lightbox="assets/plates/plate-01-image.png" data-caption="PLATE 01 — Terminals: draggable, snappable PTY workspace with Claude Code and Antigravity launchers, branch indicators, and live status list." aria-label="Inspect Terminals screenshot full size">
+              <img src="assets/plates/plate-01-image.png" alt="DeepSeek Harness Terminals plugin showing four tiled PowerShell PTY windows, Claude and Antigravity launch buttons in the top toolbar, and live terminal status sidebar" width="3200" height="2000" fetchpriority="high">
+            </button>
+          </figure>
+
+          <div class="agent-connector" aria-hidden="true">
+            <span class="connector-text">CHANGED BY <br>AGENT</span>
+            <span class="connector-line">
+              <svg width="72" height="14" viewBox="0 0 72 14" fill="none">
+                <line class="connector-shaft" x1="0" y1="7" x2="66" y2="7" stroke="currentColor" stroke-width="1.5"/>
+                <path class="connector-head" d="M61 2L68 7L61 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </span>
+          </div>
+
+          <figure class="plate-frame">
+            <figcaption class="plate-header">
+              <span class="plate-title">PLATE 02 — CODE DIFFS</span>
+              <span class="plate-meta">dsh-code-editor · MONACO GIT DIFF</span>
+            </figcaption>
+            <button type="button" class="plate-zoom" data-lightbox="assets/plates/plate-02-image.png" data-caption="PLATE 02 — Code: Monaco side-by-side git diff editor with file tree, stage/commit controls, and agent-changed file markers." aria-label="Inspect Code Editor screenshot full size">
+              <img src="assets/plates/plate-02-image.png" alt="DeepSeek Harness Code plugin showing the file explorer, git commit panel, and Monaco side-by-side diff editor" width="3200" height="2000" fetchpriority="high">
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="security">
+      <div class="shell">
+        <div class="section-head">
+          <h2>SYSTEM SPECS &amp; LOOPBACK SECURITY</h2>
+          <div class="keymap-inline" aria-label="Keyboard shortcuts">
+            <span><kbd>Ctrl+Shift+O</kbd> Overseer</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span><kbd>F1</kbd> Help</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span><kbd>Ctrl+E</kbd> Quick Open</span>
+          </div>
+        </div>
+
+        <div class="spec-table-wrap">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th scope="col">MODULE</th>
+                <th scope="col">BINDING</th>
+                <th scope="col">PROTOCOL</th>
+                <th scope="col">AUTH &amp; BOUNDARY</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Module"><strong>Host Routes &amp; PTY</strong></td>
+                <td data-label="Binding"><code>127.0.0.1</code> loopback only</td>
+                <td data-label="Protocol">HTTP + WebSocket</td>
+                <td data-label="Auth &amp; Boundary">Per-boot token; rejects non-loopback peers and Hosts</td>
+              </tr>
+              <tr>
+                <td data-label="Module"><strong>Code Filesystem</strong></td>
+                <td data-label="Binding">Registered folders only</td>
+                <td data-label="Protocol">Direct Git CLI (no shell)</td>
+                <td data-label="Auth &amp; Boundary">Refuses symlink escapes and <code>.git</code> internals; sanitized Markdown</td>
+              </tr>
+              <tr>
+                <td data-label="Module"><strong>Outbound Traffic</strong></td>
+                <td data-label="Binding">Zero plugin telemetry</td>
+                <td data-label="Protocol">Local process only</td>
+                <td data-label="Auth &amp; Boundary">Only your own agents and explicit <code>Ctrl+Shift+O</code> Overseer queries</td>
+              </tr>
+              <tr>
+                <td data-label="Module"><strong>Runtime &amp; OS</strong></td>
+                <td data-label="Binding">DSH <code>&gt;= 0.1.5</code> · Node <code>22+</code></td>
+                <td data-label="Protocol">Git · <code>~/.ssh/config</code></td>
+                <td data-label="Auth &amp; Boundary">Windows (primary) · Linux (supported) · macOS (untested) · MIT</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="agents">
+      <div class="shell">
+        <div class="section-head">
+          <h2>NATIVE CLAUDE CODE &amp; ANTIGRAVITY CLI SUPPORT</h2>
+          <span class="section-note">First-class launchers, attention detection, and usage hooks</span>
+        </div>
+
+        <div class="agent-matrix">
+          <article class="agent-column">
+            <div class="agent-col-head">
+              <span class="signal-dot signal-claude" aria-hidden="true"></span>
+              <h3>Claude Code CLI</h3>
+              <span class="agent-badge">FULL INTEGRATION</span>
+            </div>
+            <p class="agent-lead">Launch Claude terminals in one click from the workspace toolbar with full lifecycle visibility.</p>
+            <ul class="spec-list">
+              <li><strong>Agent states &amp; attention:</strong> live Working, Idle, and Needs-You badges with desktop notifications and optional chime.</li>
+              <li><strong>Subscription usage bar:</strong> live 5-hour and 7-day usage windows with a burn-rate forecast right in the stats bar.</li>
+              <li><strong>Sub-agents panel:</strong> inspect active sub-agents alongside your main session without switching windows.</li>
+              <li><strong>Changed-by-agent markers:</strong> files edited by a Claude session are flagged directly inside the Code editor tree and diff view.</li>
+            </ul>
+          </article>
+
+          <article class="agent-column">
+            <div class="agent-col-head">
+              <span class="signal-dot signal-agy" aria-hidden="true"></span>
+              <h3>Antigravity CLI (<code>agy</code>)</h3>
+              <span class="agent-badge">NATIVE SUPPORT</span>
+            </div>
+            <p class="agent-lead">Run <code>agy</code> sessions side by side with Claude in the same snappable PTY workspace.</p>
+            <ul class="spec-list">
+              <li><strong>One-click launcher &amp; status:</strong> dedicated Antigravity toolbar button with live working and attention state detection.</li>
+              <li><strong>Usage &amp; file markers:</strong> opt-in integration surfaces usage metrics and marks agent-edited files in the Code tab.</li>
+              <li><strong>Pattern alerts:</strong> configure text or regex triggers to raise any terminal's attention badge on matching output.</li>
+              <li><strong>Side-by-side review:</strong> switch from an <code>agy</code> PTY straight to Monaco side-by-side diffs and stage only the hunks you want.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="plugins">
+      <div class="shell">
+        <div class="section-head">
+          <h2>TWO PACKAGES, ONE MONOREPO</h2>
+          <span class="section-note">Install either plugin standalone or together</span>
+        </div>
+
+        <div class="plugin-rows">
+          <div class="plugin-row">
+            <div class="plugin-id">
+              <h3>Terminals</h3>
+              <a class="pkg-link" href="https://www.npmjs.com/package/@nikodem5/dsh-web-terminal" target="_blank" rel="noopener noreferrer">
+                @nikodem5/dsh-web-terminal
+                <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3.5 2.5H9.5V8.5M9.2 2.8L2.5 9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>
+              </a>
+            </div>
+            <div class="plugin-details">
+              <p>A free-form workspace of real PTY terminals that survive page reloads — built for supervising several coding agents without losing scrollback or layout.</p>
+              <dl class="feature-dl">
+                <div>
+                  <dt>Workspace &amp; layouts</dt>
+                  <dd>Drag, resize, snap, pin, or arrange with Grid, Columns, Rows, Main + Side, Cascade, and Mission Control overview.</dd>
+                </div>
+                <div>
+                  <dt>Overseer (<code>Ctrl+Shift+O</code>)</dt>
+                  <dd>Read-only AI panel that answers questions across your open terminals using the model configured in DSH.</dd>
+                </div>
+                <div>
+                  <dt>Shell &amp; SSH ergonomics</dt>
+                  <dd>Command blocks for PowerShell and bash (jump between commands, failed-command flags, sticky bar), clickable file paths, broadcast/send selection, and <code>~/.ssh/config</code> hosts.</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+          <div class="plugin-row">
+            <div class="plugin-id">
+              <h3>Code</h3>
+              <a class="pkg-link" href="https://www.npmjs.com/package/@nikodem5/dsh-code-editor" target="_blank" rel="noopener noreferrer">
+                @nikodem5/dsh-code-editor
+                <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3.5 2.5H9.5V8.5M9.2 2.8L2.5 9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>
+              </a>
+            </div>
+            <div class="plugin-details">
+              <p>A fast Monaco editor and Git review surface inside DeepSeek Harness so you never have to leave the app to inspect what your agents touched.</p>
+              <dl class="feature-dl">
+                <div>
+                  <dt>Monaco + safe saving</dt>
+                  <dd>Tabbed editing, side-by-side and inline diff views, disk-change conflict detection, quick open (<code>Ctrl+E</code>), search in files, and sanitized Markdown preview.</dd>
+                </div>
+                <div>
+                  <dt>Complete Git workflow</dt>
+                  <dd>Status, stage/unstage/discard, commit, amend, branches, fetch/pull/push, commit history, and nested repository support.</dd>
+                </div>
+                <div>
+                  <dt>Scoped by design</dt>
+                  <dd>Reads and writes strictly inside folders you register; refuses symlink escapes and <code>.git</code> internals.</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block section-install" id="install">
+      <div class="shell">
+        <div class="section-head">
+          <h2>INSTALL IN TWO COMMANDS</h2>
+          <div class="install-tabs" role="tablist" aria-label="Installation method">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" aria-controls="panel-npm" id="tab-npm">npm (DSH CLI)</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-release" id="tab-release">Release Zip</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-source" id="tab-source">From Source</button>
+          </div>
+        </div>
+
+        <div class="install-panel" id="panel-npm" role="tabpanel" aria-labelledby="tab-npm">
+          <div class="code-grid">
+            <div class="code-sheet">
+              <div class="code-sheet-head">
+                <span>Desktop app (<code>--profile desktop</code>)</span>
+                <button type="button" class="mini-copy" data-copy-target="cmd-desktop">COPY</button>
+              </div>
+              <pre><code id="cmd-desktop">dsh plugin --profile desktop add @nikodem5/dsh-web-terminal
+dsh plugin --profile desktop add @nikodem5/dsh-code-editor</code></pre>
+            </div>
+
+            <div class="code-sheet">
+              <div class="code-sheet-head">
+                <span>Browser GUI (<code>dsh web</code>)</span>
+                <button type="button" class="mini-copy" data-copy-target="cmd-web">COPY</button>
+              </div>
+              <pre><code id="cmd-web">dsh plugin --profile web add @nikodem5/dsh-web-terminal
+dsh plugin --profile web add @nikodem5/dsh-code-editor</code></pre>
+            </div>
+          </div>
+          <p class="panel-footnote">Restart DeepSeek Harness afterwards so plugins load at startup. Remove any plugin with <code>dsh plugin --profile &lt;profile&gt; remove &lt;name&gt;</code>.</p>
+        </div>
+
+        <div class="install-panel" id="panel-release" role="tabpanel" aria-labelledby="tab-release" hidden>
+          <div class="code-sheet">
+            <div class="code-sheet-head">
+              <span>Offline archive (<code>dsh-plugins-0.2.1.zip</code>)</span>
+              <a class="sheet-link" href="https://github.com/Nikodem5/dsh-web-terminal/releases" target="_blank" rel="noopener noreferrer">
+                Download from GitHub Releases
+                <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3.5 2.5H9.5V8.5M9.2 2.8L2.5 9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>
+              </a>
+            </div>
+            <pre><code id="cmd-release"># 1. Download and unzip dsh-plugins-0.2.1.zip
+# 2. Close DeepSeek Harness
+node install.mjs desktop      # or: web (omit profile for both; --dry-run previews)
+# 3. Start DeepSeek Harness</code></pre>
+          </div>
+          <p class="panel-footnote">Pass <code>--package @nikodem5/dsh-web-terminal</code> or <code>@nikodem5/dsh-code-editor</code> to install a single plugin, or <code>--remove desktop</code> to uninstall.</p>
+        </div>
+
+        <div class="install-panel" id="panel-source" role="tabpanel" aria-labelledby="tab-source" hidden>
+          <div class="code-sheet">
+            <div class="code-sheet-head">
+              <span>Clone, build, and install locally</span>
+              <button type="button" class="mini-copy" data-copy-target="cmd-source">COPY</button>
+            </div>
+            <pre><code id="cmd-source">git clone https://github.com/Nikodem5/dsh-web-terminal.git
+cd dsh-web-terminal
+npm install
+npm run build
+npm run install:desktop      # or install:web; restart the app afterwards</code></pre>
+          </div>
+          <p class="panel-footnote">After installing from source, press <kbd>F1</kbd> in Terminals and use <strong>Update from source</strong> to pull, rebuild, and reinstall in one click.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <strong>DeepSeek Harness Plugins</strong>
+        <span>MIT License · © 2026 Nikodem Marcinkiewicz</span>
+      </div>
+      <nav class="footer-links" aria-label="Project links">
+        <a href="https://github.com/Nikodem5/dsh-web-terminal" target="_blank" rel="noopener noreferrer">Repository</a>
+        <a href="https://github.com/Nikodem5/dsh-web-terminal/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="https://www.npmjs.com/package/@nikodem5/dsh-web-terminal" target="_blank" rel="noopener noreferrer">npm: terminals</a>
+        <a href="https://www.npmjs.com/package/@nikodem5/dsh-code-editor" target="_blank" rel="noopener noreferrer">npm: code-editor</a>
+        <a href="https://github.com/Nikodem5/dsh-web-terminal/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">Security</a>
+        <a href="https://github.com/Nikodem5/dsh-web-terminal/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog</a>
+      </nav>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="plate-lightbox" aria-label="Full-resolution screenshot preview">
+    <div class="lightbox-bar">
+      <p id="lightbox-caption"></p>
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">ESC · CLOSE</button>
+    </div>
+    <img id="lightbox-img" src="assets/plates/plate-01-image.png" alt="Terminals workspace preview">
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
