@@ -233,6 +233,76 @@ body {
   text-wrap: balance;
 }
 
+.hero-why {
+  margin: 1rem 0 0;
+  max-width: 72ch;
+  font-size: clamp(1.05rem, 1.5vw, 1.3rem);
+  line-height: 1.45;
+  font-weight: 600;
+  color: var(--ink-on-navy);
+}
+
+.hero-why + .hero-subcopy {
+  margin-top: 0.75rem;
+}
+
+.hero-prereq {
+  margin-top: 1.5rem;
+  max-width: 72ch;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule-on-navy);
+}
+
+.prereq-note {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.5;
+  color: var(--ink-on-navy-muted);
+}
+
+.prereq-note a {
+  color: var(--ink-on-navy);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prereq-step {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.9rem;
+}
+
+.prereq-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--ink-on-navy);
+}
+
+.prereq-step code {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--rule-on-navy);
+  border-radius: 3px;
+  color: var(--ink-on-navy);
+  overflow-wrap: anywhere;
+}
+
+.prereq-hint {
+  font-size: 0.85rem;
+  color: var(--ink-on-navy-muted);
+}
+
+.panel-prereq {
+  margin: 0 0 1rem;
+  font-size: 0.93rem;
+  color: var(--ink);
+}
+
 .hero-subcopy {
   margin: 1rem 0 0;
   max-width: 72ch;
