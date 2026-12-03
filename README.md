@@ -2,6 +2,8 @@
 
 Terminals and a code editor for the DeepSeek Harness (DSH) desktop app, built for running several coding agents side by side and reviewing what they change.
 
+**Website:** [nikodem5.github.io/dsh-web-terminal](https://nikodem5.github.io/dsh-web-terminal/)
+
 [![CI](https://github.com/Nikodem5/dsh-web-terminal/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Nikodem5/dsh-web-terminal/actions/workflows/ci.yml)
 [![npm: @nikodem5/dsh-web-terminal](https://img.shields.io/npm/v/@nikodem5/dsh-web-terminal)](https://www.npmjs.com/package/@nikodem5/dsh-web-terminal)
 [![npm: @nikodem5/dsh-code-editor](https://img.shields.io/npm/v/@nikodem5/dsh-code-editor)](https://www.npmjs.com/package/@nikodem5/dsh-code-editor)
