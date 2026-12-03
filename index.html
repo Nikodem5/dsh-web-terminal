@@ -47,17 +47,14 @@
         <p class="hero-why">
           Supervise several coding agents in one app: see which Claude Code or Antigravity CLI session needs you, then review what each one changed in side-by-side diffs, without switching windows.
         </p>
-        <p class="hero-subcopy">
-          Run <strong>Claude Code</strong> and <strong>Antigravity CLI</strong> side by side in persistent local PTY terminals and inspect every git diff in a full Monaco editor. Zero cloud proxy, pure loopback.
-        </p>
         <div class="hero-prereq">
           <p class="prereq-note">
             These plugins are for <a href="https://github.com/deepseek-ai/deepseek-harness" target="_blank" rel="noopener noreferrer">DeepSeek Harness</a> (DSH), DeepSeek AI's open-source agent harness where everything is a plugin. MIT licensed, in developer preview.
           </p>
           <div class="prereq-step">
             <span class="prereq-label">STEP 1 · GET DSH FIRST</span>
-            <code>npx @deepseek-ai/dsh web</code>
-            <span class="prereq-hint">Needs Node.js. Starts the Web UI at http://127.0.0.1:3080. Then add the plugins below.</span>
+            <code>npm install -g @deepseek-ai/dsh</code>
+            <span class="prereq-hint">Needs Node.js 24.9 or newer. Installs the <code>dsh</code> command; then add the plugins below.</span>
           </div>
         </div>
       </div>
@@ -297,7 +294,7 @@
         </div>
 
         <div class="install-panel" id="panel-npm" role="tabpanel" aria-labelledby="tab-npm">
-          <p class="panel-prereq">Get DSH first: run <code>npx @deepseek-ai/dsh web</code> (needs Node.js; opens the Web UI at http://127.0.0.1:3080), then add the plugins.</p>
+          <p class="panel-prereq">Get DSH first: run <code>npm install -g @deepseek-ai/dsh</code> (needs Node.js 24.9 or newer), then add the plugins.</p>
           <div class="code-grid">
             <div class="code-sheet">
               <div class="code-sheet-head">

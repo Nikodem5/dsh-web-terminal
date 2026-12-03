@@ -242,10 +242,6 @@ body {
   color: var(--ink-on-navy);
 }
 
-.hero-why + .hero-subcopy {
-  margin-top: 0.75rem;
-}
-
 .hero-prereq {
   margin-top: 1.5rem;
   max-width: 72ch;
@@ -292,6 +288,13 @@ body {
   overflow-wrap: anywhere;
 }
 
+.prereq-hint code {
+  padding: 0;
+  border: 0;
+  font-size: inherit;
+  color: var(--ink-on-navy);
+}
+
 .prereq-hint {
   font-size: 0.85rem;
   color: var(--ink-on-navy-muted);
@@ -301,19 +304,6 @@ body {
   margin: 0 0 1rem;
   font-size: 0.93rem;
   color: var(--ink);
-}
-
-.hero-subcopy {
-  margin: 1rem 0 0;
-  max-width: 72ch;
-  font-size: clamp(1rem, 1.35vw, 1.18rem);
-  line-height: 1.5;
-  color: var(--ink-on-navy-muted);
-}
-
-.hero-subcopy strong {
-  color: var(--ink-on-navy);
-  font-weight: 600;
 }
 
 .agent-strip {
